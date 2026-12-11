@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Buscando estágio ou vaga júnior em desenvolvimento</strong><br />
+  <strong>Buscando oportunidade júnior em desenvolvimento de software</strong><br />
   Ciência da Computação · UNINOVE
 </p>
 
@@ -17,7 +17,7 @@
 
 ## 👋 Sobre mim
 
-Estudo Ciência da Computação na UNINOVE e desenvolvo projetos pessoais e acadêmicos para praticar aplicações web, APIs e testes. Neste perfil, cada projeto tem seu próprio README com contexto e instruções de execução.
+Sou graduado em Ciência da Computação pela UNINOVE desde dezembro de 2025 e desenvolvo projetos pessoais e acadêmicos para praticar aplicações web, APIs e testes. Neste perfil, cada projeto tem seu próprio README com contexto e instruções de execução.
 
 ## 🧰 Tecnologias em prática
 
