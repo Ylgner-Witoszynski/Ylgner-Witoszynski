@@ -1,6 +1,6 @@
 # Olá, sou Ylgner Witoszynski Santana
 
-Busco estágio ou vaga júnior em desenvolvimento de software. Curso Ciência da Computação na UNINOVE e construo projetos web e APIs para praticar interfaces, integração com serviços e testes.
+Busco estágio ou vaga júnior em desenvolvimento de software. Curso Ciência da Computação na UNINOVE e desenvolvo projetos web e APIs para praticar interfaces, integração com serviços e testes.
 
 Este perfil reúne projetos próprios, acadêmicos e exercícios de estudo; os READMEs descrevem o contexto e como executar cada projeto.
 
