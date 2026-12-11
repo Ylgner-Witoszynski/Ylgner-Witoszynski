@@ -70,8 +70,9 @@ Uso projetos pessoais para transformar o que estudo em aplicações que podem se
       <p><sub>JavaScript · HTML · CSS · PWA</sub></p>
     </td>
     <td width="50%">
-      <h3>🧭 Em evolução</h3>
-      <p>Continuo aprimorando documentação, testes e experiência de uso dos projetos publicados.</p>
+      <h3><a href="https://github.com/Ylgner-Witoszynski/site-spider-man">🕸️ site-spider-man</a></h3>
+      <p>Landing page conceitual de Homem-Aranha: Um Novo Dia, com trailer, animações e trechos interativos.</p>
+      <p><sub>JavaScript</sub></p>
     </td>
   </tr>
 </table>
